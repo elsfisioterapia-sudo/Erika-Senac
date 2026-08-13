@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meu style  -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Icone do site  -->
+    <link rel="shortcut icon" href="./assets/img/favicon.ico" type="image/x-icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    
+    <!-- Nome da guia -->
+    <title>Senac TI36</title>
+</head>
+
+<body>
+
+    <!-- header.container>img+nav>a*4^a>button{Meu Senac} -->
+    <header class="container">
+        <img src="./assets/img/logo_senac_default.png" alt="">
+        <nav>
+            <!-- quando precisa linkar a um ID utilizamos a #  -->
+            <a href="#home">home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#blog">blog</a>
+            <a href="#explore">explore</a>
+        </nav>
+        <a href=""><button>Meu Senac</button></a>
+    </header>
+    <main>
+
+
+        <!-- section#home>.container>input:search -->
+        <section id="home">
+            <div class="container">
+                <input type="search" placeholder=" O que você Procura?">
+            </div>
+        </section>
+
+
+        <!-- section#sobre>h2.titulo{Sobre Nós} -->
+        <section id="sobre">
+            <h2 class="titulo">Sobre Nós</h2>
+            <!-- .container>.textoSobre>h3{Senac São Miguel Paulista}+p+a>button{Ver Mais} -->
+
+            <div class="container">
+
+                <div class="textoSobre">
+                    <h3>Senac São Miguel Paulista</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi tempore provident adipisci,
+                        fugiat officia quaerat eaque ullam distinctio saepe? At inventore culpa ab perferendis obcaecati
+                        repudiandae ea debitis et consequuntur. Nam beatae ipsum laudantium facere autem et! Veniam
+                        ullam a sequi, quo quam numquam asperiores, deleniti libero dolorem voluptate repellendus.</p>
+                    <a href=""><button>Ver Mais</button></a>
+                </div>
+
+                <figure>
+                    <img src="./assets/img/senacSaoMiguel.webp" alt="">
+                    <figcaption>Fachada são miguel</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+
+        <!-- section#blog>h2.titulo+.container>h3+p+a>button -->
+
+        <section id="blog">
+            <h2 class="titulo">Histórias do Senac</h2>
+            <div class="container">
+                <h3> Senac na Minha História</h3>
+                <p>Conheça as histórias na nova seção do Blog.</p>
+                <a href=""><button>Conhecer histórias </button></a>
+            </div>
+        </section>
+
+        <!-- section#explore>h2.titulo+.container>article.cardExplore*3>img+h3+p+a>button -->
+
+
+     
+        <section id="explore">
+            <h2 class="titulo">Explore Senac</h2>
+
+            <div class="container">
+
+                <article class="cardExplore forum">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Diálogos sobre o futuro da educação </h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto aliquid quisquam recusandae.</p>
+                    <a href=""><button>Fazer Inscrição</button></a>
+                </article>
+
+                <article class="cardExplore pesquisa">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Panorama  EPT</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores quia assumenda doloribus!</p>
+                    <a href=""><button>Conferir pesquisa</button></a>
+                </article>
+
+                <article class="cardExplore campanha">
+                    <img src="./assets/img/logo_senac_explore.png" alt="">
+                    <h3>Quer fazer? <br> Senac</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla sed voluptatem nemo!</p>
+                    <a href=""><button> Conhecer campanha</button></a>
+                </article>
+            </div>
+        </section>
+
+
+
+    </main>
+
+<footer>
+
+    <h3> &copy; testeee</h3>
+</footer>
+
+
+
+</body>
+
+</html>
